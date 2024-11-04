@@ -2,6 +2,8 @@ These commands are typically used by database administrators (DBAs) to manage us
 
 ## Create a New User
 ```sql
+ALTER SESSION SET CONTAINER = FREEPDB1;
+
 CREATE USER "zhamri" IDENTIFIED BY "zhamri123";
 ```
 
