@@ -1,10 +1,12 @@
 ```sql
 sudo docker exec -it oracle-free sqlplus sys/abc123 as sysdba
 
+SHOW CON_NAME;
+
 ALTER SESSION SET CONTAINER = FREEPDB1;  ## set db to FREEPDB1
 
 CREATE USER "zhamri" IDENTIFIED BY "zhamri123";  ## nama huruf kecil
-GRANT CONNECT, RESOURCE TO "zhamri";
+GRANT DBA TO "zhamri";
 
 SELECT username FROM all_users WHERE username = 'zhamri';
 
