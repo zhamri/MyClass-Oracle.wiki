@@ -10,6 +10,8 @@ GRANT DBA TO "zhamri";
 
 SELECT username FROM all_users WHERE username = 'zhamri';
 
+sudo docker exec -it oracle-free sqlplus zhamri/zhamri123 as sysdba
+
 sudo docker exec -it oracle-free sqlplus "zhamri"/zhamri123@localhost:1521/FREEPDB1
 sudo docker exec -it oracle-free sqlplus "zhamri"/zhamri123@FREEPDB1
 ```
