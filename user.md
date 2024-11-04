@@ -21,3 +21,26 @@ GRANT SELECT, INSERT, UPDATE ON "d1_student_realtime" TO "zhamri";
 ```sql
 GRANT DBA TO "zhamri";
 ```
+
+## Change a User’s Password
+
+## Lock or Unlock a User Account
+
+## Drop (Delete) a User
+
+## View All Users
+
+## Check the Current User
+
+## Alter User to Grant or Revoke Quota on Tablespaces
+
+## Change User’s Default Tablespace and Temporary Tablespace
+
+## Check User Privileges
+
+## Revoke Privileges from a User
+```sql
+REVOKE privilege FROM username;
+
+REVOKE CREATE TABLE FROM username;
+```
