@@ -23,14 +23,41 @@ GRANT DBA TO "zhamri";
 ```
 
 ## Change a User’s Password
+```sql
+ALTER USER "zhamri" IDENTIFIED BY new_password;
+```
 
 ## Lock or Unlock a User Account
+1. Lock a user account to prevent login:
+```sql
+ALTER USER username ACCOUNT LOCK;
+```
+2. Unlock a user account to allow login:
+```sql
+ALTER USER username ACCOUNT UNLOCK;
+```
 
 ## Drop (Delete) a User
+Delete a user and all associated objects:
+```sql
+DROP USER username CASCADE;
+```
 
 ## View All Users
+List all users you have access to:
+```sql
+SELECT username FROM all_users;
+```
+
+List all users (requires DBA privileges):
+```sql
+SELECT username FROM dba_users;
+```
 
 ## Check the Current User
+```sql
+SELECT USER FROM dual;
+```
 
 ## Alter User to Grant or Revoke Quota on Tablespaces
 
