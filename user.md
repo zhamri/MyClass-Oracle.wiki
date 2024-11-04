@@ -59,11 +59,17 @@ SELECT username FROM dba_users;
 SELECT USER FROM dual;
 ```
 
-## Alter User to Grant or Revoke Quota on Tablespaces
-
-## Change User’s Default Tablespace and Temporary Tablespace
-
 ## Check User Privileges
+List system privileges:
+```sql
+SELECT * FROM user_sys_privs WHERE username = 'USERNAME';
+```
+
+List object privileges:
+```sql
+SELECT * FROM user_tab_privs WHERE grantee = 'USERNAME';
+```
+
 
 ## Revoke Privileges from a User
 ```sql
