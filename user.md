@@ -45,6 +45,22 @@ Delete a user and all associated objects:
 DROP USER username CASCADE;
 ```
 
+Drop a user who is currently connected
+```sql
+SELECT sid, serial# 
+FROM v$session 
+WHERE username = 'ZHAMRI';
+
+
+ALTER SYSTEM KILL SESSION 'sid,serial#';
+
+## example
+ALTER SYSTEM KILL SESSION '196,63300';
+
+DROP USER ZHAMRI CASCADE;
+```
+
+
 ## View All Users
 List all users you have access to:
 ```sql
