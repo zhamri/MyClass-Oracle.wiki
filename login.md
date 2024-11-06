@@ -14,4 +14,9 @@ sudo docker exec -it oracle-free sqlplus zhamri/zhamri123 as sysdba
 
 sudo docker exec -it oracle-free sqlplus "zhamri"/zhamri123@localhost:1521/FREEPDB1
 sudo docker exec -it oracle-free sqlplus "zhamri"/zhamri123@FREEPDB1
+
+OR
+
+sudo docker exec -it oracle-free bash
+sqlplus "\"zhamri\"/zhamri123@//localhost:1521/freepdb1"
 ```
